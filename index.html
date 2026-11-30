@@ -7,1122 +7,218 @@
   <meta name="description" content="Karuna's Laboratory at the Faculty of Pharmacy, Chiang Mai University. Translational research connecting clinical science, molecular biology, and innovative technologies.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,650&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --ink: #201634;
-      --muted: #6f657d;
-      --purple: #4a1f75;
-      --magenta: #bd2e55;
-      --gold: #e3a714;
-      --teal: #1faaa0;
-      --coral: #f1634a;
-      --blue: #2f75a8;
-      --paper: #fbfaf7;
-      --line: #e8e1df;
-      --white: #ffffff;
-      --shadow: 0 18px 45px rgba(46, 31, 68, 0.12);
-      --nav-height: 78px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      color: var(--ink);
-      background:
-        linear-gradient(rgba(74, 31, 117, 0.035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(74, 31, 117, 0.035) 1px, transparent 1px),
-        linear-gradient(180deg, #fffefd 0%, #f8f3ef 46%, #fbfaf7 100%);
-      background-size: 34px 34px, 34px 34px, auto;
-      font-family: "DM Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.55;
-    }
-
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .shell {
-      width: min(1180px, calc(100% - 40px));
-      margin: 0 auto;
-    }
-
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      border-bottom: 1px solid rgba(232, 225, 223, 0.78);
-      background:
-        linear-gradient(90deg, rgba(255, 255, 255, 0.78), rgba(251, 250, 247, 0.92)),
-        rgba(251, 250, 247, 0.92);
-      backdrop-filter: blur(16px);
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      min-height: var(--nav-height);
-      gap: 24px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      min-width: 250px;
-    }
-
-    .brand-mark {
-      width: 52px;
-      height: 52px;
-      border-radius: 8px;
-      object-fit: cover;
-      object-position: 9% 53%;
-      background: var(--white);
-      box-shadow: 0 8px 22px rgba(74, 31, 117, 0.13);
-    }
-
-    .brand-name {
-      display: grid;
-      gap: 1px;
-    }
-
-    .brand-name strong {
-      color: var(--purple);
-      font-size: 16px;
-      letter-spacing: 0;
-      text-transform: uppercase;
-    }
-
-    .brand-name span {
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      color: #4b405d;
-      font-size: 14px;
-      font-weight: 700;
-    }
-
-    .nav-links a {
-      padding: 8px 0;
-    }
-
-    .nav-action {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 40px;
-      padding: 0 16px;
-      border-radius: 999px;
-      color: var(--white);
-      background: var(--purple);
-      font-size: 14px;
-      font-weight: 800;
-      box-shadow: 0 10px 24px rgba(74, 31, 117, 0.2);
-    }
-
-    .hero {
-      position: relative;
-      isolation: isolate;
-      min-height: calc(100vh - var(--nav-height));
-      display: grid;
-      align-items: center;
-      padding: 54px 0 42px;
-      overflow: hidden;
-    }
-
-    .hero::before,
-    .hero::after {
-      position: absolute;
-      content: "";
-      inset: 0;
-      pointer-events: none;
-      z-index: -1;
-    }
-
-    .hero::before {
-      background:
-        linear-gradient(118deg, rgba(255, 255, 255, 0) 0 42%, rgba(255, 255, 255, 0.76) 42% 58%, rgba(255, 255, 255, 0) 58%),
-        linear-gradient(180deg, rgba(227, 167, 20, 0.08), rgba(31, 170, 160, 0.05) 58%, rgba(189, 46, 85, 0.05));
-    }
-
-    .hero::after {
-      opacity: 0.75;
-      background-image:
-        url("data:image/svg+xml,%3Csvg width='720' height='520' viewBox='0 0 720 520' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%234a1f75' stroke-opacity='.13' stroke-width='1.4'%3E%3Cpath d='M28 438 C118 344 172 420 260 326 S442 208 562 252 S678 198 706 112'/%3E%3Cpath d='M4 180 C88 136 164 150 236 90 S388 10 514 74 S662 90 716 26'/%3E%3Cpath d='M86 512 C126 448 176 446 232 408 S332 352 390 382 S502 392 574 324'/%3E%3C/g%3E%3Cg fill='%23bd2e55' fill-opacity='.18'%3E%3Ccircle cx='102' cy='160' r='5'/%3E%3Ccircle cx='244' cy='90' r='4'/%3E%3Ccircle cx='390' cy='382' r='4'/%3E%3Ccircle cx='562' cy='252' r='5'/%3E%3C/g%3E%3Cg fill='%231faaa0' fill-opacity='.18'%3E%3Ccircle cx='260' cy='326' r='5'/%3E%3Ccircle cx='514' cy='74' r='4'/%3E%3Ccircle cx='574' cy='324' r='5'/%3E%3C/g%3E%3C/svg%3E");
-      background-position: right -130px top 34px;
-      background-repeat: no-repeat;
-      background-size: min(62vw, 760px) auto;
-    }
-
-    .hero-grid {
-      position: relative;
-      display: grid;
-      grid-template-columns: minmax(0, 0.93fr) minmax(420px, 1.07fr);
-      align-items: center;
-      gap: 48px;
-    }
-
-    .hero-grid::before {
-      position: absolute;
-      content: "";
-      left: -38px;
-      top: 4%;
-      width: 8px;
-      height: 92%;
-      border-radius: 999px;
-      background: linear-gradient(180deg, var(--gold), var(--magenta) 48%, var(--teal));
-      opacity: 0.72;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 20px;
-      color: var(--magenta);
-      font-size: 13px;
-      font-weight: 850;
-      text-transform: uppercase;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 36px;
-      height: 3px;
-      border-radius: 999px;
-      background: var(--gold);
-    }
-
-    h1,
-    h2,
-    h3 {
-      letter-spacing: 0;
-    }
-
-    h1 {
-      max-width: 740px;
-      margin: 0;
-      color: var(--purple);
-      font-family: "Source Serif 4", Georgia, serif;
-      font-size: clamp(50px, 7vw, 88px);
-      line-height: 0.98;
-    }
-
-    .hero-copy {
-      max-width: 630px;
-      margin: 26px 0 0;
-      color: #4c405c;
-      font-size: clamp(18px, 2vw, 22px);
-    }
-
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-top: 34px;
-    }
-
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 48px;
-      padding: 0 20px;
-      border-radius: 999px;
-      border: 1px solid transparent;
-      font-weight: 850;
-    }
-
-    .button.primary {
-      color: var(--white);
-      background: var(--magenta);
-      box-shadow: 0 12px 26px rgba(189, 46, 85, 0.22);
-    }
-
-    .button.secondary {
-      color: var(--purple);
-      border-color: #d9cee4;
-      background: rgba(255, 255, 255, 0.7);
-    }
-
-    .hero-stats {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-      margin-top: 42px;
-      max-width: 620px;
-    }
-
-    .stat {
-      padding: 17px 18px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.68)),
-        rgba(255, 255, 255, 0.62);
-      box-shadow: 0 10px 28px rgba(32, 22, 52, 0.06);
-    }
-
-    .stat strong {
-      display: block;
-      color: var(--purple);
-      font-size: 26px;
-      line-height: 1;
-    }
-
-    .stat span {
-      display: block;
-      margin-top: 8px;
-      color: var(--muted);
-      font-size: 13px;
-      font-weight: 650;
-    }
-
-    .atlas {
-      position: relative;
-      min-height: 0;
-      padding: 18px;
-      border: 1px solid rgba(232, 225, 223, 0.9);
-      border-radius: 8px;
-      background:
-        linear-gradient(rgba(74, 31, 117, 0.035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(74, 31, 117, 0.035) 1px, transparent 1px),
-        #ffffff;
-      background-size: 28px 28px, 28px 28px, auto;
-      box-shadow: 0 24px 70px rgba(32, 22, 52, 0.12);
-      overflow: hidden;
-    }
-
-    .atlas::before {
-      position: absolute;
-      content: "";
-      inset: 0;
-      pointer-events: none;
-      background:
-        radial-gradient(circle at 0% 0%, rgba(227, 167, 20, 0.1), transparent 28%),
-        radial-gradient(circle at 100% 100%, rgba(31, 170, 160, 0.1), transparent 30%);
-    }
-
-    .atlas img {
-      position: relative;
-      z-index: 1;
-      width: 100%;
-      height: auto;
-      object-fit: contain;
-      object-position: center;
-      border-radius: 6px;
-    }
-
-    .atlas-badge {
-      position: relative;
-      z-index: 2;
-      width: 100%;
-      margin-top: 14px;
-      padding: 18px;
-      border: 1px solid rgba(232, 225, 223, 0.92);
-      border-radius: 8px;
-      background: rgba(255, 255, 255, 0.9);
-      box-shadow: 0 16px 38px rgba(32, 22, 52, 0.12);
-    }
-
-    .atlas-badge strong {
-      display: block;
-      color: var(--purple);
-      font-size: 15px;
-      text-transform: uppercase;
-    }
-
-    .atlas-badge span {
-      display: block;
-      margin-top: 6px;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .band {
-      position: relative;
-      padding: 78px 0;
-      border-top: 1px solid var(--line);
-      overflow: hidden;
-    }
-
-    .band::before {
-      position: absolute;
-      content: "";
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      background:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.6), rgba(244, 239, 233, 0.42)),
-        repeating-linear-gradient(135deg, transparent 0 18px, rgba(74, 31, 117, 0.035) 18px 19px);
-    }
-
-    .band.alt::before {
-      background:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.36), rgba(255, 255, 255, 0.7)),
-        repeating-linear-gradient(90deg, transparent 0 44px, rgba(31, 170, 160, 0.045) 44px 45px);
-    }
-
-    .section-head {
-      display: grid;
-      grid-template-columns: minmax(0, 0.7fr) minmax(320px, 0.3fr);
-      gap: 36px;
-      align-items: end;
-      margin-bottom: 30px;
-    }
-
-    h2 {
-      margin: 0;
-      color: var(--ink);
-      font-family: "Source Serif 4", Georgia, serif;
-      font-size: clamp(34px, 4.5vw, 56px);
-      line-height: 1.04;
-    }
-
-    .section-head p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 16px;
-    }
-
-    .pillars {
-      position: relative;
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .pillar {
-      position: relative;
-      min-height: 260px;
-      padding: 24px;
-      border-radius: 8px;
-      color: var(--white);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      overflow: hidden;
-      box-shadow: 0 18px 42px rgba(32, 22, 52, 0.14);
-    }
-
-    .pillar::before {
-      position: absolute;
-      content: "";
-      inset: 0;
-      opacity: 0.52;
-      background-image:
-        linear-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
-      background-size: 24px 24px;
-    }
-
-    .pillar::after {
-      position: absolute;
-      content: "";
-      right: -34px;
-      top: -34px;
-      width: 128px;
-      height: 128px;
-      border: 1px solid rgba(255, 255, 255, 0.26);
-      border-radius: 50%;
-    }
-
-    .pillar > * {
-      position: relative;
-      z-index: 1;
-    }
-
-    .pillar:nth-child(1) {
-      background: linear-gradient(135deg, var(--blue), #204d7b);
-    }
-
-    .pillar:nth-child(2) {
-      background: linear-gradient(135deg, var(--gold), #f06f38);
-    }
-
-    .pillar:nth-child(3) {
-      background: linear-gradient(135deg, var(--teal), #177b84);
-    }
-
-    .pillar:nth-child(4) {
-      background: linear-gradient(135deg, var(--coral), var(--magenta));
-    }
-
-    .pillar .number {
-      width: 40px;
-      height: 40px;
-      border-radius: 999px;
-      display: grid;
-      place-items: center;
-      color: rgba(255, 255, 255, 0.92);
-      border: 1px solid rgba(255, 255, 255, 0.36);
-      font-weight: 850;
-    }
-
-    .pillar h3 {
-      margin: 34px 0 10px;
-      font-size: 24px;
-      line-height: 1.08;
-    }
-
-    .pillar p {
-      margin: 0;
-      color: rgba(255, 255, 255, 0.82);
-      font-size: 15px;
-    }
-
-    .two-column {
-      display: grid;
-      grid-template-columns: minmax(0, 0.95fr) minmax(320px, 0.65fr);
-      gap: 22px;
-      align-items: stretch;
-    }
-
-    .panel {
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(255, 255, 255, 0.84)),
-        var(--white);
-      box-shadow: 0 12px 34px rgba(32, 22, 52, 0.07);
-    }
-
-    .profile-panel {
-      display: grid;
-      grid-template-columns: 250px minmax(0, 1fr);
-      min-height: 340px;
-      overflow: hidden;
-    }
-
-    .profile-photo {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-      background: var(--white);
-    }
-
-    .panel-copy {
-      padding: 30px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .label {
-      color: var(--magenta);
-      font-size: 13px;
-      font-weight: 850;
-      text-transform: uppercase;
-    }
-
-    .panel-copy h3,
-    .mini-panel h3 {
-      margin: 12px 0 12px;
-      color: var(--purple);
-      font-size: 30px;
-      line-height: 1.08;
-    }
-
-    .panel-copy p,
-    .mini-panel p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 16px;
-    }
-
-    .affiliations {
-      display: grid;
-      gap: 10px;
-      margin-top: 22px;
-    }
-
-    .affiliation {
-      padding: 12px 14px;
-      border: 1px solid rgba(74, 31, 117, 0.12);
-      border-radius: 8px;
-      color: #4c405c;
-      background: rgba(255, 255, 255, 0.72);
-      font-size: 14px;
-      font-weight: 650;
-    }
-
-    .mini-panel {
-      padding: 28px;
-    }
-
-    .profile-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 22px;
-    }
-
-    .profile-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      min-height: 42px;
-      padding: 0 14px;
-      border: 1px solid rgba(74, 31, 117, 0.16);
-      border-radius: 999px;
-      color: var(--purple);
-      background:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(244, 239, 233, 0.76));
-      font-size: 14px;
-      font-weight: 800;
-    }
-
-    .profile-link span {
-      display: grid;
-      place-items: center;
-      width: 28px;
-      height: 28px;
-      border-radius: 999px;
-      color: var(--white);
-      background: var(--purple);
-      font-size: 12px;
-      letter-spacing: 0;
-    }
-
-    .metric-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 12px;
-      margin-top: 24px;
-    }
-
-    .metric {
-      padding: 18px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: rgba(255, 255, 255, 0.76);
-    }
-
-    .metric strong {
-      display: block;
-      color: var(--purple);
-      font-size: 30px;
-      line-height: 1;
-    }
-
-    .metric span {
-      display: block;
-      margin-top: 8px;
-      color: var(--muted);
-      font-size: 13px;
-      font-weight: 700;
-      text-transform: uppercase;
-    }
-
-    .project-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .project-card {
-      min-height: 230px;
-      padding: 24px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: rgba(255, 255, 255, 0.82);
-      box-shadow: 0 12px 30px rgba(32, 22, 52, 0.06);
-    }
-
-    .project-card strong {
-      display: block;
-      color: var(--purple);
-      font-size: 14px;
-      margin-bottom: 20px;
-    }
-
-    .project-card h3 {
-      margin: 0 0 12px;
-      font-size: 21px;
-      line-height: 1.16;
-    }
-
-    .project-card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 15px;
-    }
-
-    .status {
-      display: inline-flex;
-      margin-top: 18px;
-      color: var(--magenta);
-      font-size: 12px;
-      font-weight: 850;
-      text-transform: uppercase;
-    }
-
-    .speaking-list {
-      display: grid;
-      gap: 14px;
-    }
-
-    .talk {
-      display: grid;
-      grid-template-columns: 120px minmax(0, 1fr);
-      gap: 22px;
-      padding: 22px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: rgba(255, 255, 255, 0.82);
-    }
-
-    .talk-year {
-      color: var(--purple);
-      font-size: 26px;
-      font-weight: 850;
-      line-height: 1;
-    }
-
-    .talk-month {
-      display: block;
-      margin-top: 6px;
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 850;
-      text-transform: uppercase;
-    }
-
-    .talk h3 {
-      margin: 0 0 8px;
-      font-size: 20px;
-      line-height: 1.24;
-    }
-
-    .talk p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 15px;
-    }
-
-    .join {
-      position: relative;
-      display: grid;
-      grid-template-columns: minmax(0, 0.68fr) minmax(280px, 0.32fr);
-      gap: 24px;
-      align-items: center;
-      padding: 46px;
-      border-radius: 8px;
-      color: var(--white);
-      background:
-        linear-gradient(90deg, rgba(32, 22, 52, 0.94), rgba(74, 31, 117, 0.88)),
-        url("pics/karuna-lab-map.png") center / cover;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-
-    .join::before {
-      position: absolute;
-      content: "";
-      inset: 0;
-      pointer-events: none;
-      background-image:
-        linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
-      background-size: 32px 32px;
-      mask-image: linear-gradient(90deg, black, transparent 82%);
-    }
-
-    .join > * {
-      position: relative;
-      z-index: 1;
-    }
-
-    .join h2 {
-      color: var(--white);
-      font-size: clamp(32px, 4vw, 50px);
-    }
-
-    .join p {
-      max-width: 680px;
-      margin: 16px 0 0;
-      color: rgba(255, 255, 255, 0.78);
-      font-size: 17px;
-    }
-
-    .contact-card {
-      padding: 22px;
-      border-radius: 8px;
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-    }
-
-    .contact-card strong,
-    .contact-card a,
-    .contact-card span {
-      display: block;
-    }
-
-    .contact-card strong {
-      font-size: 18px;
-    }
-
-    .contact-card a,
-    .contact-card span {
-      margin-top: 8px;
-      color: rgba(255, 255, 255, 0.78);
-      font-size: 14px;
-    }
-
-    .footer {
-      padding: 28px 0 42px;
-      color: var(--muted);
-      font-size: 14px;
-      background: rgba(255, 255, 255, 0.52);
-    }
-
-    @media (max-width: 1020px) {
-      .nav-links {
-        display: none;
-      }
-
-      .hero-grid,
-      .section-head,
-      .two-column,
-      .join {
-        grid-template-columns: 1fr;
-      }
-
-      .hero {
-        min-height: auto;
-      }
-
-      .pillars,
-      .project-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .metric-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 700px) {
-      .shell {
-        width: min(100% - 28px, 1180px);
-      }
-
-      .brand {
-        min-width: 0;
-      }
-
-      .brand-name strong {
-        font-size: 14px;
-      }
-
-      .brand-name span {
-        display: none;
-      }
-
-      .nav-action {
-        min-height: 38px;
-        padding: 0 12px;
-        font-size: 13px;
-      }
-
-      .hero-grid {
-        gap: 32px;
-      }
-
-      h1 {
-        font-size: 48px;
-      }
-
-      .hero-stats,
-      .pillars,
-      .profile-panel,
-      .project-grid,
-      .talk {
-        grid-template-columns: 1fr;
-      }
-
-      .profile-photo {
-        max-height: 360px;
-      }
-
-      .band {
-        padding: 54px 0;
-      }
-
-      .join {
-        padding: 30px;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400..750&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <!-- CONTENT: site navigation and lab identity -->
   <header class="topbar">
     <div class="shell nav">
       <a class="brand" href="#home">
-        <img class="brand-mark" src="pics/karuna-logo.png" alt="Karuna's Laboratory logo">
+        <span class="brand-mark"><img src="pics/karuna-logo.png" alt="" width="1254" height="1254"></span>
         <span class="brand-name">
           <strong>Karuna's Laboratory</strong>
           <span>Faculty of Pharmacy, Chiang Mai University</span>
         </span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#about">About</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href="#projects">Projects</a>
+        <a href="#about">About</a>
         <a href="#speaking">Speaking</a>
+        <a class="nav-action" href="#contact">Contact</a>
       </nav>
-      <a class="nav-action" href="#contact">Contact</a>
     </div>
   </header>
 
   <main id="home">
     <!-- CONTENT: homepage hero -->
-    <section class="hero">
-      <div class="shell hero-grid">
-        <div>
-          <div class="eyebrow">Translational research laboratory</div>
-          <h1>From molecular insight to clinical impact.</h1>
-          <p class="hero-copy">
-            Karuna's Laboratory connects basic science, clinical research, collaborative networks,
-            and innovative technologies to advance precision translational medicine.
-          </p>
-          <div class="cta-row">
-            <a class="button primary" href="#research">Explore Research</a>
-            <a class="button secondary" href="#contact">Collaborate</a>
+    <section class="hero" aria-labelledby="main-content">
+      <div class="shell hero-content">
+        <p class="eyebrow">Translational research &middot; Chiang Mai University</p>
+        <h1 id="main-content" tabindex="-1">Karuna's<br>Laboratory</h1>
+        <p class="hero-copy">
+          We connect molecular and clinical research to better understand disease and advance precision medicine.
+        </p>
+        <div class="cta-row">
+          <a class="button primary" href="#research">Explore research <span aria-hidden="true">&darr;</span></a>
+          <a class="button secondary" href="#contact">Collaborate</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="metrics-band">
+      <div class="shell metrics-inner">
+        <p class="metrics-title">Research at a glance</p>
+        <div class="hero-stats" aria-label="Research metrics">
+          <div class="stat">
+            <strong>27</strong>
+            <span>Publications</span>
           </div>
-          <div class="hero-stats" aria-label="Research metrics">
-            <div class="stat">
-              <strong>26</strong>
-              <span>Publications</span>
-            </div>
-            <div class="stat">
-              <strong>71</strong>
-              <span>Citations</span>
-            </div>
-            <div class="stat">
-              <strong>6</strong>
-              <span>h-index</span>
-            </div>
+          <div class="stat">
+            <strong>95</strong>
+            <span>Citations</span>
+          </div>
+          <div class="stat">
+            <strong>6</strong>
+            <span>h-index</span>
           </div>
         </div>
-
-        <figure class="atlas">
-          <img src="pics/karuna-lab-map.png" alt="Karuna's Laboratory translational research atlas">
-          <figcaption class="atlas-badge">
-            <strong>Research atlas</strong>
-            <span>Clinical research, basic research, innovative technologies, and collaboration as one connected program.</span>
-          </figcaption>
-        </figure>
+        <a class="text-link" href="#publications">View publications <span aria-hidden="true">&rarr;</span></a>
       </div>
-    </section>
-
-    <!-- CONTENT: about the PI and lab identity -->
-    <section class="band" id="about">
-      <div class="shell two-column">
-        <article class="panel profile-panel">
-          <img class="profile-photo" src="pics/IMG_3795.jpg" alt="Dr. Narainrit Karuna">
-          <div class="panel-copy">
-            <span class="label">Principal investigator</span>
-            <h2>Dr. Narainrit Karuna</h2>
-            <p>
-              Researcher in translational research and cardiovascular pharmacology,
-              with work spanning proteomics, transcriptomics, biomarkers, epigenetics,
-              pharmacogenomics, and precision medicine.
-            </p>
-            <div class="affiliations">
-              <div class="affiliation">Faculty of Pharmacy, Chiang Mai University, Thailand</div>
-              <div class="affiliation">Wellcome-Wolfson Institute, Queen's University Belfast, UK</div>
-            </div>
-          </div>
-        </article>
-
-        <aside class="panel mini-panel">
-          <span class="label">Lab mission</span>
-          <h3>Bench-to-bedside research with clinical relevance.</h3>
-          <p>
-            The lab focuses on translating molecular findings into actionable strategies
-            for patient care, particularly in cardiovascular disease, diabetes, cancer,
-            infection, and biomarker discovery.
-          </p>
-        </aside>
-      </div>
-    </section>
+    </div>
 
     <!-- CONTENT: research pillars -->
-    <section class="band alt" id="research">
+    <section class="band" id="research">
       <div class="shell">
-        <div class="section-head">
-          <h2>Four connected directions.</h2>
+        <div class="section-head with-intro">
+          <h2>Research areas</h2>
           <p>
-            These pillars organize the lab's scientific identity, from clinical cohorts
-            and patient questions to cellular models, omics technologies, and shared collaborations.
+            Our work spans cardiovascular pharmacology, diabetic cardiomyopathy, heart failure,
+            cancer, and infection. We study biomarkers and the molecular mechanisms that shape
+            disease progression, including the effects of environmental stressors.
           </p>
         </div>
-        <div class="pillars">
-          <article class="pillar">
-            <span class="number">01</span>
-            <div>
+        <div class="research-layout">
+          <div class="pillars">
+            <article class="pillar">
               <h3>Clinical research</h3>
               <p>Cardiovascular diseases, cancer, infection, biomarkers, and clinical databases.</p>
-            </div>
-          </article>
-          <article class="pillar">
-            <span class="number">02</span>
-            <div>
+            </article>
+            <article class="pillar">
               <h3>Basic research</h3>
               <p>In vitro models, molecular analyses, animal studies, PCR, DNA, RNA, and proteins.</p>
-            </div>
-          </article>
-          <article class="pillar">
-            <span class="number">03</span>
-            <div>
+            </article>
+            <article class="pillar">
               <h3>Collaboration</h3>
               <p>Shared research networks, training, international partnerships, and knowledge exchange.</p>
-            </div>
-          </article>
-          <article class="pillar">
-            <span class="number">04</span>
-            <div>
+            </article>
+            <article class="pillar">
               <h3>Technology</h3>
               <p>Transcriptomics, proteomics, epigenomics, pharmacogenomics, and bioinformatics.</p>
-            </div>
-          </article>
+            </article>
+          </div>
+          <figure class="atlas" id="atlas">
+            <img src="pics/research-atlas.png" width="1600" height="900" loading="lazy"
+              alt="Karuna's Laboratory Research Atlas. Clinical research, experimental models, and omics are supported by collaboration and sharing.">
+            <figcaption>
+              <strong>Research Atlas</strong>
+              <span class="atlas-links">
+                <a class="text-link" href="pics/research-atlas.png">Open full-size atlas <span aria-hidden="true">&nearr;</span></a>
+                <a class="text-link" href="pics/karuna-lab-map.png">Detailed atlas <span aria-hidden="true">&nearr;</span></a>
+              </span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
     <!-- CONTENT: publications and profile links -->
-    <section class="band" id="publications">
-      <div class="shell two-column">
-        <article class="panel mini-panel">
-          <span class="label">Research outputs</span>
+    <section class="band alt" id="publications">
+      <div class="shell">
+        <div class="section-head">
           <h2>Publications</h2>
-          <div class="metric-grid">
-            <div class="metric">
-              <strong>26</strong>
-              <span>Publications</span>
+        </div>
+        <div class="publication-layout">
+          <div>
+            <div class="metric-grid">
+              <div class="metric">
+                <strong>27</strong>
+                <span>Publications</span>
+              </div>
+              <div class="metric">
+                <strong>95</strong>
+                <span>Citations</span>
+              </div>
+              <div class="metric">
+                <strong>6</strong>
+                <span>h-index</span>
+              </div>
+              <div class="metric">
+                <strong>5</strong>
+                <span>i10-index</span>
+              </div>
             </div>
-            <div class="metric">
-              <strong>71</strong>
-              <span>Citations</span>
-            </div>
-            <div class="metric">
-              <strong>6</strong>
-              <span>h-index</span>
-            </div>
-            <div class="metric">
-              <strong>3</strong>
-              <span>i10-index</span>
+            <p class="source-note">Google Scholar &middot; <time datetime="2026-11-30">30 November 2026</time></p>
+            <div class="profile-links" aria-label="Publication profile links">
+              <a class="text-link" href="https://scholar.google.com/citations?user=GNqb7rYAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+                Google Scholar <span aria-hidden="true">&nearr;</span>
+              </a>
+              <a class="text-link" href="https://www.researchgate.net/profile/Narainrit-Karuna" target="_blank" rel="noopener">
+                ResearchGate <span aria-hidden="true">&nearr;</span>
+              </a>
+              <a class="text-link" href="https://orcid.org/0000-0002-4050-7469" target="_blank" rel="noopener">
+                ORCID <span aria-hidden="true">&nearr;</span>
+              </a>
             </div>
           </div>
-          <div class="profile-links" aria-label="Publication profile links">
-            <a class="profile-link" href="https://scholar.google.com/citations?user=GNqb7rYAAAAJ&hl=en" target="_blank" rel="noopener">
-              <span>GS</span>
-              Google Scholar
-            </a>
-            <a class="profile-link" href="https://www.researchgate.net/profile/Narainrit-Karuna" target="_blank" rel="noopener">
-              <span>RG</span>
-              ResearchGate
-            </a>
-            <a class="profile-link" href="https://orcid.org/0000-0002-4050-7469" target="_blank" rel="noopener">
-              <span>ID</span>
-              ORCID
-            </a>
+          <div class="publication-list">
+            <h3>Selected publications</h3>
+            <article class="publication">
+              <p class="journal">International Journal of Radiation Oncology, Biology, Physics &middot; 2026</p>
+              <h4><a href="https://doi.org/10.1016/j.ijrobp.2026.02.203">Sacubitril/Valsartan as a Cardiac Radioprotector</a></h4>
+              <p>Ghita-Pettigrew M, Kerr BN, Brown KH, Karuna N, et al.</p>
+            </article>
+            <article class="publication">
+              <p class="journal">Journal of Translational Medicine &middot; 2025</p>
+              <h4><a href="https://doi.org/10.1186/s12967-025-06563-7">Proteomic-based biomarker discovery reveals panels of diagnostic biomarkers for early identification of heart failure subtypes</a></h4>
+              <p>Karuna N, Tonry C, Ledwidge M, et al.</p>
+            </article>
           </div>
-        </article>
-
-        <aside class="panel mini-panel">
-          <span class="label">Research areas</span>
-          <h3>Current focus areas</h3>
-          <p>
-            Cardiovascular pharmacology, diabetic cardiomyopathy, heart failure,
-            cancer, proteomics and biomarkers, pharmacogenomics, epigenetics,
-            precision medicine, and environmental stressors in cardiovascular disease.
-          </p>
-        </aside>
+        </div>
       </div>
     </section>
 
     <!-- CONTENT: research projects -->
-    <section class="band alt" id="projects">
+    <section class="band" id="projects">
       <div class="shell">
         <div class="section-head">
-          <h2>Research projects.</h2>
+          <h2>Research projects</h2>
         </div>
         <div class="project-grid">
           <article class="project-card">
-            <strong>01</strong>
             <h3>Biomarker Discovery for Heart Failure Subtypes</h3>
             <p>Untargeted proteomics to distinguish HFpEF from HFrEF and improve diagnosis beyond BNP measurements.</p>
-            <span class="status">Completed - Published 2025</span>
+            <span class="status completed">Completed &middot; Published 2025</span>
           </article>
           <article class="project-card">
-            <strong>02</strong>
             <h3>Epigenetic Regulation in Diabetic Cardiomyopathy</h3>
             <p>DNA methylation and histone modifications in heart failure progression among diabetic populations.</p>
             <span class="status">Ongoing</span>
           </article>
           <article class="project-card">
-            <strong>03</strong>
             <h3>Environmental Stress and Cardiovascular Disease</h3>
             <p>Investigating the impact of environmental stressors in pathogenic cardiovascular disease.</p>
-            <span class="status">Ongoing</span>
+            <span class="status completed">Completed &middot; Published 2026</span>
           </article>
           <article class="project-card">
-            <strong>04</strong>
             <h3>Biomarkers in Children with Bacterial Infection</h3>
             <p>Proteomics-based discovery of novel biomarkers in pediatric bacterial infection.</p>
             <span class="status">Ongoing</span>
           </article>
           <article class="project-card">
-            <strong>05</strong>
             <h3>Sacubitril/Valsartan as Cardiac Radioprotector</h3>
             <p>Bridging mechanistic insights and clinical implementation in radiation oncology.</p>
-            <span class="status">Completed - Published 2026</span>
+            <span class="status completed">Completed &middot; Published 2026</span>
           </article>
           <article class="project-card">
-            <strong>06</strong>
             <h3>Febrile Neutropenia Diagnosis and Biomarkers</h3>
             <p>Revealing novel biomarkers for children with febrile neutropenia.</p>
-            <span class="status">Ongoing</span>
+            <span class="status completed">Completed &middot; Published 2026</span>
           </article>
           <article class="project-card">
-            <strong>07</strong>
             <h3>CARDIATEAM: Diabetic Cardiomyopathy</h3>
             <p>Investigating diabetic cardiomyopathy with multi-omics approaches.</p>
             <span class="status">Ongoing</span>
           </article>
           <article class="project-card">
-            <strong>08</strong>
             <h3>Micro-nanoplastics in Cardiovascular Diseases</h3>
             <p>Investigating the impact of micro-nanoplastics in cardiovascular disease mechanisms.</p>
             <span class="status">Ongoing</span>
           </article>
           <article class="project-card">
-            <strong>09</strong>
             <h3>Epigenetic Age and Essence of Chicken</h3>
             <p>Randomized controlled trial investigating the impact of Essence of Chicken on epigenetic age.</p>
             <span class="status">Ongoing</span>
@@ -1131,11 +227,37 @@
       </div>
     </section>
 
+    <!-- CONTENT: about the PI and lab identity -->
+    <section class="band alt" id="about">
+      <div class="shell about-layout">
+        <article class="profile-panel">
+          <img class="profile-photo" src="pics/IMG_3795.jpg" alt="Dr. Narainrit Karuna" width="917" height="1105" loading="lazy">
+          <div>
+            <span class="label">Principal investigator</span>
+            <h2>Dr. Narainrit Karuna</h2>
+            <p>
+              Researcher in translational research and cardiovascular pharmacology,
+              with work spanning proteomics, transcriptomics, biomarkers, epigenetics,
+              pharmacogenomics, and precision medicine.
+            </p>
+            <div class="affiliations">
+              <div>Faculty of Pharmacy, Chiang Mai University, Thailand</div>
+              <div>Wellcome-Wolfson Institute, Queen's University Belfast, UK</div>
+            </div>
+          </div>
+        </article>
+        <figure class="team-photo">
+          <img src="pics/cardiateam.jpg" alt="CARDIATEAM collaborators gathered outdoors" width="2048" height="1536" loading="lazy">
+          <figcaption>CARDIATEAM collaborators</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <!-- CONTENT: selected speaking entries -->
     <section class="band" id="speaking">
       <div class="shell">
         <div class="section-head">
-          <h2>Speaking and presentations.</h2>
+          <h2>Speaking and presentations</h2>
         </div>
         <div class="speaking-list">
           <article class="talk">
@@ -1227,23 +349,23 @@
     </section>
 
     <!-- CONTENT: contact and collaboration -->
-    <section class="band alt" id="contact">
+    <section class="band" id="contact">
       <div class="shell">
         <div class="join">
           <div>
-            <h2>Train, collaborate, and build translational science.</h2>
+            <h2>Contact and collaboration</h2>
             <p>
               The lab welcomes inquiries from researchers, students, clinicians, and conference organizers.
               For collaboration, speaking invitations, and student opportunities, email the lab directly.
             </p>
           </div>
-          <div class="contact-card">
+          <address class="contact-card">
             <strong>Karuna's Laboratory</strong>
             <a href="mailto:narainrit.k@cmu.ac.th">narainrit.k@cmu.ac.th</a>
             <span>Department of Pharmaceutical Care</span>
             <span>Faculty of Pharmacy, Chiang Mai University</span>
             <span>239 Suthep Road, Chiang Mai 50200, Thailand</span>
-          </div>
+          </address>
         </div>
       </div>
     </section>
@@ -1251,7 +373,8 @@
 
   <footer class="footer">
     <div class="shell">
-      &copy; 2026 Karuna's Laboratory, Faculty of Pharmacy, Chiang Mai University
+      <span>&copy; 2026 Karuna's Laboratory, Faculty of Pharmacy, Chiang Mai University</span>
+      <a href="#home">Back to top <span aria-hidden="true">&uarr;</span></a>
     </div>
   </footer>
 </body>
